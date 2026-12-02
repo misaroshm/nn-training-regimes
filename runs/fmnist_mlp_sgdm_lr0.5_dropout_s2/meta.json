@@ -1,0 +1,28 @@
+{
+  "run_id": "fmnist_mlp_sgdm_lr0.5_dropout_s2",
+  "args": {
+    "dataset": "fmnist",
+    "arch": "mlp",
+    "opt": "sgdm",
+    "lr": 0.5,
+    "reg": "dropout",
+    "seed": 2,
+    "epochs": 10,
+    "batch": 128,
+    "train_n": 0,
+    "probe_n": 512,
+    "sharp_every": 100,
+    "power_iters": 20,
+    "device": "auto",
+    "data_dir": "./data",
+    "out_dir": "runs",
+    "run_id": ""
+  },
+  "status": "diverged",
+  "test_acc": null,
+  "device": "mps",
+  "torch": "2.14.1",
+  "python": "3.14.3",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "finished": "2026-10-21 17:15:01"
+}

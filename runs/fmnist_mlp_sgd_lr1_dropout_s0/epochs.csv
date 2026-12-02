@@ -1,0 +1,2 @@
+epoch,step,train_loss,val_loss,val_acc,grad_norm,update_norm,time_s
+0,0,nan,2.324464978027344,0.0554,nan,nan,0.0

@@ -1,0 +1,28 @@
+{
+  "run_id": "fmnist_mlp_adamw_lr0.001_bn_s2",
+  "args": {
+    "dataset": "fmnist",
+    "arch": "mlp",
+    "opt": "adamw",
+    "lr": 0.001,
+    "reg": "bn",
+    "seed": 2,
+    "epochs": 10,
+    "batch": 128,
+    "train_n": 0,
+    "probe_n": 512,
+    "sharp_every": 100,
+    "power_iters": 20,
+    "device": "auto",
+    "data_dir": "./data",
+    "out_dir": "runs",
+    "run_id": ""
+  },
+  "status": "ok",
+  "test_acc": 0.8933,
+  "device": "mps",
+  "torch": "2.14.1",
+  "python": "3.14.3",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "finished": "2026-10-22 03:28:51"
+}
